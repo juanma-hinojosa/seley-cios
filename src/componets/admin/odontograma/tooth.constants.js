@@ -5,7 +5,7 @@ export const STATES = ["", "caries", "restaurado",
 export const COLORS = {
   "": "#f5f5f5",
   caries: "#E63946",
-  restaurado: "#1D3557",
+  restaurado: "#00aae4",
   temporales: '#008000',
   sellantes: '#FFFF00',
   ausentes: '#000',
